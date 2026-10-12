@@ -20,7 +20,7 @@ Otherwise you can contact us at [info@365id.com](mailto:info@365id.com) for furt
 
 In order to get started with development a regular pc should be sufficient, we have an example using docker and python that will get you started easily. But docker or python is not at all a requirement for integrating the SDK.
 
-- A browser capable of running javascript modules. Chrome, Firefox and Safari all work.
+- A browser capable of running javascript modules and WebAssembly SIMD: Chrome/Edge 91+, Firefox 89+, Safari/iOS Safari 16.4+ or Samsung Internet 16+.
 - A HD web camera connected to the pc.
 
 <br/>
